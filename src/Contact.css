@@ -1,0 +1,40 @@
+.contact {
+  width: 50%;
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color:darkgray;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+ 
+}
+
+.contact h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    width: 90%;
+    padding: 25px;
+    margin-top: 50px;
+   
+  }
+
+  .contact h1 {
+    font-size: 2rem;
+  }
+
+  .contact p {
+    font-size: 1rem;
+  }
+}
